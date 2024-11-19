@@ -123,5 +123,7 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 <p>link: https://lucid.app/lucidchart/8c407cfd-3fcf-4ae1-afb7-60f9b8e2ed18/edit?invitationId=inv_e6d0463d-0f75-4e5b-94a4-677ac70cc146&page=0_0#</p>
 <h2>Diagrama de Casos se Uso</h2>
 <p>link: https://lucid.app/lucidchart/56dd31c2-1804-45b9-a2a2-a98de3ed5387/edit?invitationId=inv_082d5041-89c7-49d6-8d4b-e0ef70127810&page=0_0# </p>
+<h2>Diagrama de Projeto</h2>
+<p>link: https://lucid.app/lucidchart/4080e160-e97c-42ed-8cdc-1dcfc348a472/edit?page=0_0&invitationId=inv_8c29b78c-009e-4ccc-a4f0-0d17862afccd#</p>
 
 
