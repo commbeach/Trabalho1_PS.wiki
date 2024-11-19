@@ -4,7 +4,7 @@
 <p>Luiz Zottich: Desenvolvedor</p>
 <p>Lucas Lopes: Desenvolvedor</p>
 <p>Mafe Mattos: Analista de Sistema, Desenvolvedor</p>
-<p>Marlon: Project Owner, Desenvolvedor</p>
+<p>Marlon Silva: Project Owner, Desenvolvedor</p>
 <p>Wal Caldeira: Scrum Master, Desenvolvedor</p>
 <h2>Objetivo Estratégico do Projeto</h2>
 <p>O objetivo estratégico do projeto é definido pela seguinte frase:</p>
