@@ -120,7 +120,7 @@ O objetivo principal da aplicação é automatizar e gerenciar esse processo de 
 <h2>Tecnologia Utilizada</h2>
 A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos utilizar essa ferramenta porque foi a estudada em sala de aula e a que mais facilitaria a visualização do back-end sem precisar de front-end ou um software de banco de dados. 
 <h2>Diagrama de Classe</h2>
-<p>l![https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png]</p>
+<p>l![https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png]![diagrama de classe](https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png)</p>
 <h2>Diagrama de Casos se Uso</h2>
 <p>![](https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png)link: https://lucid.app/lucidchart/56dd31c2-1804-45b9-a2a2-a98de3ed5387/edit?invitationId=inv_082d5041-89c7-49d6-8d4b-e0ef70127810&page=0_0# </p>
 <h2>Diagrama de Projeto</h2>
