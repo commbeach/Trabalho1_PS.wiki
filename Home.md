@@ -122,7 +122,7 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 <h2>Diagrama de Classe</h2>
 <p>l![https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png]</p>
 <h2>Diagrama de Casos se Uso</h2>
-<p>link: https://lucid.app/lucidchart/56dd31c2-1804-45b9-a2a2-a98de3ed5387/edit?invitationId=inv_082d5041-89c7-49d6-8d4b-e0ef70127810&page=0_0# </p>
+<p>![](https://github.com/commbeach/Trabalho1_PS/imagem/diagrama_classe.png)link: https://lucid.app/lucidchart/56dd31c2-1804-45b9-a2a2-a98de3ed5387/edit?invitationId=inv_082d5041-89c7-49d6-8d4b-e0ef70127810&page=0_0# </p>
 <h2>Diagrama de Projeto</h2>
 <p>link: https://lucid.app/lucidchart/4080e160-e97c-42ed-8cdc-1dcfc348a472/edit?page=0_0&invitationId=inv_8c29b78c-009e-4ccc-a4f0-0d17862afccd#</p>
 
