@@ -46,7 +46,7 @@ O objetivo principal da aplicação é automatizar e gerenciar esse processo de 
 </ul>
 
 <h2>Personas</h2>
-<p>A Persona para o projeto é o Controlador de Manutenção. Este deve cadastrar os equipamentos, bem como seus modelos e manutenções preventivas de acordo com as especificações. A partir disso, o Operador dos Equipamentos poderá informar o Odômetro ou Horímetro do Equipamento após sua utilização. Quando o equipamento se aproximar do requerimento para manutenção, será gerada uma Ordem de Serviço, que será enviada para o Controlador de Manutenção, que deverá enviá-la ao Mecânico. Posteriormente, o Controlador registrará no sistema a data de finalização da Ordem de Manutenção para que ela possa ser concluída.</p>
+<p>A Persona para o projeto é o Controlador de Manutenção e o Operador de Equipamentos. O Controlador de Manutenções terá como função cadastrar os equipamentos, itens, serviços e modelos, assim como as manutenções que serão vinculadas ao Operador. A partir disso, o Operador dos Equipamentos poderá informar o Odômetro ou Horímetro do Equipamento após sua utilização. Quando o equipamento se aproximar do requerimento para manutenção, será gerada uma Ordem de Serviço, que será enviada para o Controlador de Manutenção, que deverá enviá-la ao Mecânico. Posteriormente, o Controlador registrará no sistema a data de finalização da Ordem de Manutenção para que ela possa ser concluída.</p>
 
 <h2>Soluções Encontradas</h2>
 <p><strong>Diferencial do Projeto:</strong> Automatização da solicitação da Ordem de Serviço e interface intuitiva para utilização pelos Operadores.</p>
