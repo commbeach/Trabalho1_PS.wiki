@@ -128,10 +128,10 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/Repository Layer.png|]]</p>
 <h2>Diagrama de Casos se Uso</h2>
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/imagem_2025-01-31_145524666.png|]]</p>
-![](https://github.com/user-attachments/assets/7dc52e41-01fc-44d0-a9e6-099c84dd2002)
+
 
 <h2>Diagrama de Projeto</h2>
-<p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/Model MVC.png|]]</p>
+<p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/Modelo MVC.png|]]</p>
 
 ## Estrutura de Pastas MVC
 ```
