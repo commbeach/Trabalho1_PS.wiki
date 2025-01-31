@@ -123,6 +123,8 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/digrama_classe.png|]]</p>
 <h2>Diagrama de Casos se Uso</h2>
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/casos_uso.png|]]</p>
+![image](https://github.com/user-attachments/assets/7dc52e41-01fc-44d0-a9e6-099c84dd2002)
+
 <h2>Diagrama de Projeto</h2>
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/projeto.png|]]</p>
 
