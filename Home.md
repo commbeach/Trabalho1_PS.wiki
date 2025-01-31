@@ -120,7 +120,8 @@ O objetivo principal da aplicação é automatizar e gerenciar esse processo de 
 <h2>Tecnologia Utilizada</h2>
 A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos utilizar essa ferramenta porque foi a estudada em sala de aula e a que mais facilitaria a visualização do back-end sem precisar de front-end ou um software de banco de dados. 
 <h2>Diagrama de Classe</h2>
-<p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/digrama_classe.png|]]</p>
+<h3> Controle e DTO Layer</h3>
+<p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/Controller e DTO Layer.png|]]</p>
 <h2>Diagrama de Casos se Uso</h2>
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/imagem_2025-01-31_145524666.png|]]</p>
 ![](https://github.com/user-attachments/assets/7dc52e41-01fc-44d0-a9e6-099c84dd2002)
