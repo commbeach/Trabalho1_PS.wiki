@@ -128,26 +128,61 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 
 ## Estrutura de Pastas MVC
 ```
-APIUsuarioEndereco/
+Gerenciador_Manutencao/
 ├── Models/
-│   ├── Entities/
-│   │   ├── Usuario.cs
-│   │   └── Endereco.cs
-│   └── DTOs/
-│       ├── UsuarioDTO.cs
-│       └── EnderecoDTO.cs
-├── Controllers/
-│   ├── UsuarioController.cs
-│   └── EnderecoController.cs
+│   ├── Entitiy/
+│   │   ├── Equipamento.cs
+|   |   ├── Item.cs
+|   |   ├── Manutencao.cs
+|   |   ├── Modelo.cs
+│   │   └── OrdemServico.cs
+│   └── DTO/
+│       ├── RequestDTO/
+|       |   ├── EquipamentoRequestDTO.cs
+|       |   ├── ItemRequestDTO.cs
+|       |   ├── ManutencaoRequestDTO.cs
+|       |   ├── ModeloRequestDTO.cs
+|       |   └── OrdemServicoRequestDTO.cs
+│       └── ResponseDTO/
+|           ├── EquipamentoResponseDTO.cs
+|           ├── ItemResponseDTO.cs
+|           ├── ManutencaoResponseDTO.cs
+|           ├── ModeloResponseDTO.cs
+|           └── OrdemServicoResponseDTO.cs
+├── Controller/
+│    ├── EquipamentoController.cs
+|    ├── ItemResponseController.cs
+|    ├── ManutencaoController.cs
+|    ├── ModeloResponseController.cs
+|    └── OrdemServicoResponseController.cs
 ├── Data/
 │   └── AppDbContext.cs
 ├── Repository/
 │   ├── Interfaces/
-│   │   ├── IUsuarioRepository.cs
-│   │   └── IEnderecoRepository.cs
-│   └── Implementations/
-│       ├── UsuarioRepository.cs
-│       └── EnderecoRepository.cs
+|   |   ├── IEquipamentoRep.cs
+|   |   ├── IItemRep.cs
+|   |   ├── IManutencaoRep.cs
+|   |   ├── IModeloRep.cs
+│   │   └── IOrdemServicoRep.cs
+│   └── Implementacao/
+|       ├── EquipamentoRep.cs
+|       ├── ItemRep.cs
+|       ├── ManutencaoRep.cs
+|       ├── ModeloRep.cs
+│       └── OrdemServicoRep.cs
+├── Service/
+│   ├── Interfaces/
+|   |   ├── IEquipamentoServ.cs
+|   |   ├── IItemServ.cs
+|   |   ├── IManutencaoServ.cs
+|   |   ├── IModeloServ.cs
+│   │   └── IOrdemServicoServ.cs
+│   └── Implementacao/
+|       ├── EquipamentoServ.cs
+|       ├── ItemServ.cs
+|       ├── ManutencaoServ.cs
+|       ├── ModeloServ.cs
+│       └── OrdemServicoServ.cs
 └── Program.cs
 ```
 
