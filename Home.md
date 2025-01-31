@@ -126,3 +126,28 @@ A tecnologia utilizada foi o C#, fazendo uma API mínima com .NET. Escolhemos ut
 <h2>Diagrama de Projeto</h2>
 <p>[[https://github.com/commbeach/Trabalho1_PS/blob/main/imagem/projeto.png|]]</p>
 
+## Estrutura de Pastas MVC
+```
+APIUsuarioEndereco/
+├── Models/
+│   ├── Entities/
+│   │   ├── Usuario.cs
+│   │   └── Endereco.cs
+│   └── DTOs/
+│       ├── UsuarioDTO.cs
+│       └── EnderecoDTO.cs
+├── Controllers/
+│   ├── UsuarioController.cs
+│   └── EnderecoController.cs
+├── Data/
+│   └── AppDbContext.cs
+├── Repository/
+│   ├── Interfaces/
+│   │   ├── IUsuarioRepository.cs
+│   │   └── IEnderecoRepository.cs
+│   └── Implementations/
+│       ├── UsuarioRepository.cs
+│       └── EnderecoRepository.cs
+└── Program.cs
+```
+
