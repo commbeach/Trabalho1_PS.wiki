@@ -162,8 +162,6 @@ Gerenciador_Manutencao/
 |    ├── ManutencaoController.cs
 |    ├── ModeloResponseController.cs
 |    └── OrdemServicoResponseController.cs
-├── Data/
-│   └── AppDbContext.cs
 ├── Repository/
 │   ├── Interfaces/
 |   |   ├── IEquipamentoRep.cs
